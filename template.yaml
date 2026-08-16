@@ -4,6 +4,9 @@ metadata:
   name: nodejs-service
   title: Node.js Microservice
   description: Creates a new Node.js service with Docker and CI/CD
+  tags:
+   - nodejs
+   - recommended
 spec:
   owner: platform-team
   type: service
